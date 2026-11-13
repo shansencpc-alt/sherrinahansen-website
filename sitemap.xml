@@ -1,11 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://sherrinahansen.com/</loc></url>
-  <url><loc>https://sherrinahansen.com/art</loc></url>
-  <url><loc>https://sherrinahansen.com/paintings</loc></url>
-  <url><loc>https://sherrinahansen.com/just-a-pen</loc></url>
-  <url><loc>https://sherrinahansen.com/collection</loc></url>
-  <url><loc>https://sherrinahansen.com/free-gifts</loc></url>
-  <url><loc>https://sherrinahansen.com/my-story</loc></url>
-  <url><loc>https://sherrinahansen.com/chat</loc></url>
+  <url><loc>https://sherrinahansen.com/art.html</loc></url>
+  <url><loc>https://sherrinahansen.com/paintings.html</loc></url>
+  <url><loc>https://sherrinahansen.com/just-a-pen.html</loc></url>
+  <url><loc>https://sherrinahansen.com/collection.html</loc></url>
+  <url><loc>https://sherrinahansen.com/free-gifts.html</loc></url>
+  <url><loc>https://sherrinahansen.com/my-story.html</loc></url>
+  <url><loc>https://sherrinahansen.com/chat.html</loc></url>
+  <url><loc>https://sherrinahansen.com/books.html</loc></url>
+  <url><loc>https://sherrinahansen.com/coloring-books.html</loc></url>
+  <url><loc>https://sherrinahansen.com/solace.html</loc></url>
+  <url><loc>https://sherrinahansen.com/nanas-joy.html</loc></url>
+  <url><loc>https://sherrinahansen.com/wonder-egg.html</loc></url>
+  <url><loc>https://sherrinahansen.com/trace-to-color.html</loc></url>
+  <url><loc>https://sherrinahansen.com/teaching-adult-learners.html</loc></url>
 </urlset>
