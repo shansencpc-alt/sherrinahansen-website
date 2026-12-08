@@ -599,7 +599,6 @@ section {
 }
 
 .door--amber .door__label { color: rgba(20,103,108,0.8); }
-.door--amber h3, .door--amber p { color: #14676C; }
 
 .door h3 {
   font-family: 'Playfair Display', serif;
@@ -636,6 +635,11 @@ section {
   background: rgba(255,255,255,0.15);
   border-color: #FFFFFF;
 }
+
+.door.door--amber h3,
+.door.door--amber p { color: #14676C; }
+.door.door--amber .btn-door { color: #14676C; border-color: #14676C; }
+.door.door--amber .btn-door:hover { background: rgba(20,103,108,0.1); border-color: #14676C; }
 
 @media (max-width: 700px) {
   .three-doors { grid-template-columns: 1fr; }
