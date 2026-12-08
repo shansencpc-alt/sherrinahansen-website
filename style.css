@@ -3,11 +3,11 @@
    Brand Colors:
      Deep Teal:    #14676C
      Mid Coral:    #EE6B57
-     Sand:         #F5EEE3
+     Sand:         #F3E9DA
      White:        #FFFFFF
    Tonal helpers (gradients/hover only):
      Teal dark #0F5054, Coral dark #D85A47,
-     Sand dark #E8DCCB
+     Sand dark #E6D9C4
    ============================================ */
 
 /* --- Google Fonts --- */
@@ -102,7 +102,7 @@ section {
 }
 
 /* --- Colors / Backgrounds --- */
-.bg-cream    { background-color: #F5EEE3; }
+.bg-cream    { background-color: #F3E9DA; }
 .bg-teal     { background-color: #14676C; }
 .bg-red      { background-color: #EE6B57; color: #FFFFFF; }
 .bg-charcoal { background-color: #14676C; color: #FFFFFF; }
@@ -196,7 +196,7 @@ section {
 }
 
 .btn--cream:hover {
-  background-color: #F5EEE3;
+  background-color: #F3E9DA;
   color: #14676C;
 }
 
@@ -354,7 +354,7 @@ section {
 .page-header {
   padding: 9rem 0 6rem;
   text-align: center;
-  background-color: #F5EEE3;
+  background-color: #F3E9DA;
   clip-path: polygon(0 0, 100% 0, 100% 88%, 0 100%);
   margin-bottom: -2rem;
 }
@@ -429,7 +429,7 @@ section {
   font-style: italic;
   font-size: clamp(3.5rem, 10vw, 7.5rem);
   font-weight: 400;
-  color: #F5EEE3;
+  color: #F3E9DA;
   margin-bottom: 1.25rem;
   line-height: 1.05;
   text-shadow: 0 2px 20px rgba(0,0,0,0.15);
@@ -580,7 +580,7 @@ section {
 
 .door--teal  { background: linear-gradient(145deg, #0F5054, #14676C); }
 .door--red   { background: linear-gradient(145deg, #D85A47, #EE6B57); }
-.door--amber { background: linear-gradient(145deg, #E8DCCB, #F5EEE3); }
+.door--amber { background: linear-gradient(145deg, #E6D9C4, #F3E9DA); }
 
 .door__icon {
   font-size: 2.8rem;
@@ -766,7 +766,7 @@ section {
 
 .email-form button {
   padding: 0.75rem 1.5rem;
-  background-color: #F5EEE3;
+  background-color: #F3E9DA;
   color: #0F5054;
   border: 2px solid #FFFFFF;
   font-family: 'Nunito', sans-serif;
@@ -793,7 +793,7 @@ section {
 /* --- Footer --- */
 .site-footer {
   background: #FFFFFF;
-  border-top: 2px solid #F5EEE3;
+  border-top: 2px solid #F3E9DA;
   padding: 3.5rem 0 2rem;
   color: #14676C;
 }
@@ -875,7 +875,7 @@ section {
 .footer-col ul li a:hover { color: #EE6B57; }
 
 .footer-bottom {
-  border-top: 1px solid #F5EEE3;
+  border-top: 1px solid #F3E9DA;
   padding-top: 1.5rem;
   text-align: center;
 }
@@ -955,7 +955,7 @@ section {
 }
 
 .chat-way__icon--teal  { background: rgba(20,103,108,0.15); }
-.chat-way__icon--amber { background: rgba(245,238,227,0.7); }
+.chat-way__icon--amber { background: rgba(243,233,218,0.7); }
 .chat-way__icon--red   { background: rgba(238,107,87,0.12); }
 
 .chat-way h4 {
@@ -1059,7 +1059,7 @@ section {
 
 .sh-studios-note {
   padding: 3rem 2.5rem;
-  border: 1px solid #F5EEE3;
+  border: 1px solid #F3E9DA;
   border-left: 5px solid #14676C;
   margin: 2rem 0;
   background-color: #FFFFFF;
@@ -1074,7 +1074,7 @@ section {
 /* --- Collection Page --- */
 .collection-section {
   padding: 3rem 0;
-  border-bottom: 1px solid #F5EEE3;
+  border-bottom: 1px solid #F3E9DA;
 }
 
 .collection-section:last-of-type {
@@ -1116,7 +1116,7 @@ section {
 
 .book-card__cover {
   aspect-ratio: 2 / 3;
-  background-color: #F5EEE3;
+  background-color: #F3E9DA;
   margin-bottom: 1rem;
   overflow: hidden;
 }
@@ -1156,7 +1156,7 @@ section {
 
 .product-card__img {
   aspect-ratio: 1;
-  background-color: #F5EEE3;
+  background-color: #F3E9DA;
   margin-bottom: 1rem;
   overflow: hidden;
 }
@@ -1187,7 +1187,7 @@ section {
 }
 
 .gift-card {
-  border: 1px solid #F5EEE3;
+  border: 1px solid #F3E9DA;
   border-top: 4px solid #14676C;
   padding: 2rem;
   text-align: center;
@@ -1311,7 +1311,7 @@ section {
     flex-direction: column;
     padding: 1.5rem 2rem;
     gap: 1.25rem;
-    border-bottom: 1px solid #F5EEE3;
+    border-bottom: 1px solid #F3E9DA;
     box-shadow: 0 4px 10px rgba(0,0,0,0.06);
   }
 
