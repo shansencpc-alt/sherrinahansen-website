@@ -5,13 +5,14 @@
      Mid Coral:    #EE6B57
      Sand:         #F3E9DA
      White:        #FFFFFF
+   Fonts: Playfair Display (headings), EB Garamond (body)
    Tonal helpers (gradients/hover only):
      Teal dark #0F5054, Coral dark #D85A47,
      Sand dark #E6D9C4
    ============================================ */
 
 /* --- Google Fonts --- */
-@import url('https://fonts.googleapis.com/css2?family=Italianno&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Nunito:wght@300;400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap');
 
 /* --- Reset & Base --- */
 *, *::before, *::after {
@@ -38,12 +39,12 @@ body::before {
 }
 
 body {
-  font-family: 'Nunito', sans-serif;
-  font-weight: 300;
+  font-family: 'EB Garamond', serif;
+  font-weight: 400;
   color: #14676C;
   background-color: #FFFFFF;
   line-height: 1.7;
-  font-size: 17px;
+  font-size: 19px;
 }
 
 img {
@@ -58,7 +59,7 @@ a {
 
 /* --- Typography --- */
 h1, h2, h3, h4 {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Playfair Display', serif;
   font-weight: 600;
   line-height: 1.2;
 }
@@ -71,7 +72,7 @@ h2 { font-size: clamp(1.8rem, 3.5vw, 2.6rem); }
 h3 { font-size: clamp(1.3rem, 2.5vw, 1.8rem); }
 
 .script {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Playfair Display', serif;
   font-style: italic;
   font-weight: 400;
 }
@@ -154,7 +155,7 @@ section {
   display: inline-block;
   padding: 0.75rem 2rem;
   border: 2px solid #14676C;
-  font-family: 'Nunito', sans-serif;
+  font-family: 'EB Garamond', serif;
   font-size: 0.9rem;
   font-weight: 600;
   letter-spacing: 0.08em;
@@ -273,7 +274,7 @@ section {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Playfair Display', serif;
   font-weight: 600;
   font-size: 1rem;
   color: #FFFFFF;
@@ -292,15 +293,16 @@ section {
 }
 
 .site-nav__logo-name {
-  font-family: 'Italianno', cursive;
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
   font-weight: 400;
-  font-size: 2rem;
+  font-size: 1.5rem;
   color: #EE6B57;
   line-height: 1;
 }
 
 .site-nav__logo-studio {
-  font-family: 'Nunito', sans-serif;
+  font-family: 'EB Garamond', serif;
   font-size: 0.6rem;
   font-weight: 600;
   letter-spacing: 0.18em;
@@ -360,7 +362,7 @@ section {
 }
 
 .page-header__subtitle {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Playfair Display', serif;
   font-style: italic;
   font-size: 1.1rem;
   color: #EE6B57;
@@ -414,7 +416,7 @@ section {
 }
 
 .hero__eyebrow {
-  font-family: 'Nunito', sans-serif;
+  font-family: 'EB Garamond', serif;
   font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.22em;
@@ -425,7 +427,7 @@ section {
 }
 
 .hero__tagline {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Playfair Display', serif;
   font-style: italic;
   font-size: clamp(3.5rem, 10vw, 7.5rem);
   font-weight: 400;
@@ -438,7 +440,7 @@ section {
 
 .hero__subline {
   font-size: 1.05rem;
-  font-weight: 300;
+  font-weight: 400;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: #FFFFFF;
@@ -478,7 +480,7 @@ section {
 }
 
 .featured-novel__lead {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Playfair Display', serif;
   font-size: clamp(1.35rem, 3vw, 1.85rem);
   font-style: italic;
   line-height: 1.35;
@@ -588,7 +590,7 @@ section {
 }
 
 .door__label {
-  font-family: 'Nunito', sans-serif;
+  font-family: 'EB Garamond', serif;
   font-size: 0.68rem;
   font-weight: 600;
   letter-spacing: 0.18em;
@@ -600,7 +602,7 @@ section {
 .door--amber h3, .door--amber p { color: #14676C; }
 
 .door h3 {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Playfair Display', serif;
   font-size: clamp(1.8rem, 3vw, 2.5rem);
   font-weight: 600;
   color: #FFFFFF;
@@ -617,7 +619,7 @@ section {
 .door .btn-door {
   display: inline-block;
   margin-top: 0.5rem;
-  font-family: 'Nunito', sans-serif;
+  font-family: 'EB Garamond', serif;
   font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.1em;
@@ -648,7 +650,7 @@ section {
 }
 
 .author-taste__quote {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Playfair Display', serif;
   font-style: italic;
   font-size: clamp(1.5rem, 3vw, 2.2rem);
   max-width: 700px;
@@ -661,7 +663,7 @@ section {
 .author-taste__quote::before {
   content: '\201C';
   font-size: clamp(6rem, 12vw, 12rem);
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Playfair Display', serif;
   color: rgba(255,255,255,0.15);
   position: absolute;
   top: -2.5rem;
@@ -736,7 +738,7 @@ section {
 
 .email-signup .subline {
   font-style: italic;
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Playfair Display', serif;
   font-size: 1.1rem;
   margin-bottom: 2rem;
   color: #FFFFFF;
@@ -754,7 +756,7 @@ section {
   padding: 0.75rem 1rem;
   border: 2px solid #14676C;
   border-right: none;
-  font-family: 'Nunito', sans-serif;
+  font-family: 'EB Garamond', serif;
   font-size: 0.95rem;
   outline: none;
   background: #FFFFFF;
@@ -769,7 +771,7 @@ section {
   background-color: #F3E9DA;
   color: #0F5054;
   border: 2px solid #FFFFFF;
-  font-family: 'Nunito', sans-serif;
+  font-family: 'EB Garamond', serif;
   font-size: 0.85rem;
   font-weight: 600;
   letter-spacing: 0.08em;
@@ -837,7 +839,7 @@ section {
 .footer-social a {
   color: #555;
   font-size: 0.8rem;
-  font-family: 'Nunito', sans-serif;
+  font-family: 'EB Garamond', serif;
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -847,7 +849,7 @@ section {
 .footer-social a:hover { color: #EE6B57; }
 
 .footer-col h4 {
-  font-family: 'Nunito', sans-serif;
+  font-family: 'EB Garamond', serif;
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.18em;
@@ -867,7 +869,7 @@ section {
 .footer-col ul li a {
   color: #666;
   font-size: 0.9rem;
-  font-family: 'Nunito', sans-serif;
+  font-family: 'EB Garamond', serif;
   text-decoration: none;
   transition: color 0.2s;
 }
@@ -883,7 +885,7 @@ section {
 .footer-bottom p {
   color: #AAA;
   font-size: 0.75rem;
-  font-family: 'Nunito', sans-serif;
+  font-family: 'EB Garamond', serif;
   letter-spacing: 0.05em;
   margin: 0;
 }
@@ -959,7 +961,7 @@ section {
 .chat-way__icon--red   { background: rgba(238,107,87,0.12); }
 
 .chat-way h4 {
-  font-family: 'Nunito', sans-serif;
+  font-family: 'EB Garamond', serif;
   font-size: 0.88rem;
   font-weight: 700;
   color: #14676C;
@@ -998,7 +1000,7 @@ section {
 }
 
 .quote-block blockquote {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Playfair Display', serif;
   font-size: clamp(1.6rem, 4vw, 2.8rem);
   font-style: italic;
   font-weight: 600;
@@ -1008,7 +1010,7 @@ section {
 }
 
 .quote-block__attr {
-  font-family: 'Nunito', sans-serif;
+  font-family: 'EB Garamond', serif;
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -1136,7 +1138,7 @@ section {
 }
 
 .book-card__title {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Playfair Display', serif;
   font-size: 1.15rem;
   margin-bottom: 0.4rem;
 }
@@ -1168,7 +1170,7 @@ section {
 }
 
 .product-card__title {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Playfair Display', serif;
   font-size: 1.1rem;
   margin-bottom: 0.3rem;
 }
@@ -1239,9 +1241,9 @@ section {
   width: 100%;
   padding: 0.85rem 1rem;
   border: 1px solid #d0c8c0;
-  font-family: 'Nunito', sans-serif;
+  font-family: 'EB Garamond', serif;
   font-size: 0.95rem;
-  font-weight: 300;
+  font-weight: 400;
   color: #14676C;
   background: #FFFFFF;
   outline: none;
