@@ -1,223 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Chat — Sherrina Hansen</title>
-  <meta name="description" content="Reach out to Sherrina Hansen. Questions, kind words, or just a hello — real messages from real people make her day." />
-  <link rel="canonical" href="https://sherrinahansen.com/chat">
-  <link rel="stylesheet" href="style.css" />
-<link rel="stylesheet" href="art.css?v=3"></head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact Sherrina Hansen</title>
+<meta name="description" content="Ask about a book or a coloring page, or just say hi. Sherrina reads every message.">
+<link rel="canonical" href="https://sherrinahansen.com/chat">
+<meta property="og:title" content="Contact Sherrina Hansen">
+<meta property="og:description" content="Ask about a book or a coloring page, or just say hi. Sherrina reads every message.">
+<meta property="og:url" content="https://sherrinahansen.com/chat">
+<meta property="og:image" content="https://sherrinahansen.com/images/books/sherrina.webp">
+<link rel="icon" href="images/books/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Playfair+Display:ital,wght@0,600;1,400&amp;display=swap">
+<link rel="stylesheet" href="style.css?v=books1">
+</head>
 <body>
+<header class="top"><a class="logo" href="index.html"><img src="images/books/logo.webp" alt="SH Studios">Sherrina Hansen</a>
+<nav aria-label="About"><a href="my-story.html">My Story</a><a href="chat.html" aria-current="page">Contact</a><a href="https://sherrinahansen.substack.com" target="_blank" rel="noopener">Subscribe</a></nav></header>
+<nav class="tabs" aria-label="Books"><a href="coloring-books.html">Coloring Books</a><a href="fiction.html">Fiction</a><a href="journals.html">Journals</a><a href="non-fiction.html">Non-Fiction</a></nav>
 
-  <!-- NAVIGATION -->
-  <nav class="site-nav">
-    <div class="site-nav__inner">
+<main>
+ <section class="band"><div class="in story" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))"><div class="t"><h1>I'd love to hear from you</h1><p>Talk about one of my books, ask about a coloring page, or just say hi because you felt like it. I am one person, not a team. So I may not respond same-day, but I will respond. That is a promise.</p><p><a href="mailto:shstudios@sherrinahansen.com">shstudios@sherrinahansen.com</a></p></div>
+ <form class="col" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+   <input type="hidden" name="access_key" value="e31fd37f-09b5-4ff9-845e-e0dfd32c76f2">
+   <input type="hidden" name="subject" value="New message from SH Studios website">
+   <input type="hidden" name="redirect" value="https://web3forms.com/success">
+   <label>Your name<input name="name" autocomplete="name" required></label>
+   <label>Email address<input name="email" type="email" autocomplete="email" required></label>
+   <label>What's this about?<select name="topic"><option value="">Pick one (or just say hi)</option><option value="books">A book question</option><option value="products">An Etsy product</option><option value="collab">Collaboration idea</option><option value="reader">Reader note</option><option value="other">Something else</option></select></label>
+   <label>Message<textarea name="message" rows="5" required></textarea></label>
+   <label class="check"><input type="checkbox" name="newsletter_signup" value="Yes">Also send me a peek into your happy little mess, about once a month.</label>
+   <button class="btn">Send message</button>
+  </form></div></section>
+</main>
 
-      <a href="index.html" class="site-nav__logo">
-        <div class="site-nav__logo-circle">
-          <img src="images/sh-logo.png" alt="SH Studios" class="site-nav__logo-img">
-        </div>
-        <div class="site-nav__logo-text">
-          <span class="site-nav__logo-name">Sherrina Hansen</span>
-          <span class="site-nav__logo-studio">SH Studios</span>
-        </div>
-      </a>
+<section class="band" style="background:var(--teal);color:#fff"><div class="in feat" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))"><div style="gap:10px"><h2>Stay in the world a little longer</h2><p>Stories and life in the messy middle, about once a month. No noise. No pressure.</p></div><form action="https://sherrinahansen.substack.com/api/v1/free?nojs=true" method="post" target="_blank"><input type="email" name="email" aria-label="Your email address" placeholder="Your email address" autocomplete="email" required><button class="btn">I'm in</button><p class="said">Don't see the email? Peek in your spam or junk folder.</p></form></div></section>
 
-      <button class="nav-toggle" aria-label="Toggle menu" onclick="toggleNav()">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-
-      <ul class="site-nav__links" id="nav-links"><li><a href="index.html">Home</a></li><li><a href="art.html">Art</a></li><li><a href="books.html">Books</a></li><li><a href="my-story.html">My Story</a></li><li><a href="https://sherrinahansen.substack.com" target="_blank" rel="noopener">Subscribe</a></li><li><a href="chat.html">Contact</a></li></ul>
-    </div>
-  </nav>
-
-  <!-- PAGE HEADER -->
-  <div class="page-header">
-    <div class="container--narrow text-center">
-      <p class="page-header__subtitle">Real messages from real people make my day.</p>
-      <h1>Chat</h1>
-      <div class="divider"><span class="divider-dot"></span></div>
-      <p style="max-width: 500px; margin: 0 auto; font-size: 0.95rem; color: #666;">I actually read these. All of them.</p>
-    </div>
-  </div>
-
-  <!-- CHAT BODY -->
-  <main class="chat-body">
-    <div class="container">
-      <div class="chat-grid">
-
-        <!-- INFO SIDE -->
-        <div class="chat-info">
-          <span class="hero__eyebrow" style="color: #14676C;">Let's talk</span>
-          <h2 style="margin-top: 0.5rem;">I'd love to hear from you.</h2>
-          <p>
-            Whether you want to talk about one of my books, ask about a coloring page, share something you made with one of my products, or just say hi because you felt like it. All of that is welcome here.
-          </p>
-          <p>
-            I am one person, not a team. So I may not respond same-day, but I will respond. That is a promise.
-          </p>
-
-          <div class="chat-ways">
-            <div class="chat-way">
-              <div class="chat-way__icon chat-way__icon--teal">📬</div>
-              <div>
-                <h4>Email me directly</h4>
-                <p><a href="mailto:shstudios@sherrinahansen.com" style="color: #14676C;">shstudios@sherrinahansen.com</a></p>
-              </div>
-            </div>
-            <div class="chat-way">
-              <div class="chat-way__icon chat-way__icon--amber">📸</div>
-              <div>
-                <h4>Find me on Instagram</h4>
-                <p><a href="https://www.instagram.com/sherrinahansen/" target="_blank" rel="noopener" style="color: #14676C;">@sherrinahansen</a>. I post there too.</p>
-              </div>
-            </div>
-            <div class="chat-way">
-              <div class="chat-way__icon chat-way__icon--red">📌</div>
-              <div>
-                <h4>Pinterest</h4>
-                <p><a href="https://www.pinterest.com/sh_studios" target="_blank" rel="noopener" style="color: #14676C;">SH Studios on Pinterest</a></p>
-              </div>
-            </div>
-            <div class="chat-way">
-              <div class="chat-way__icon chat-way__icon--amber">☕</div>
-              <div>
-                <h4>Café nights on Facebook</h4>
-                <p><a href="https://www.facebook.com/profile.php?id=100064254442328" target="_blank" rel="noopener" style="color: #14676C;">SH Studios on Facebook</a>. Events and café dates live there.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- FORM SIDE -->
-        <div>
-          <h3 style="color: #14676C; margin-bottom: 0.4rem; font-family:'Playfair Display',serif; font-size:1.6rem;">Send a message</h3>
-          <p style="font-size: 0.88rem; color: #999; margin-bottom: 1.8rem;">Fill this out and I'll get back to you.</p>
-
-          <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
-
-            <input type="hidden" name="access_key" value="e31fd37f-09b5-4ff9-845e-e0dfd32c76f2" />
-            <input type="hidden" name="subject" value="New message from SH Studios website" />
-            <input type="hidden" name="redirect" value="https://web3forms.com/success" />
-
-            <div class="form-group">
-              <label for="name">Your Name</label>
-              <input type="text" id="name" name="name" placeholder="What should I call you?" required />
-            </div>
-
-            <div class="form-group">
-              <label for="email">Email Address</label>
-              <input type="email" id="email" name="email" placeholder="So I can write you back" required />
-            </div>
-
-            <div class="form-group">
-              <label for="subject">What's this about?</label>
-              <select id="subject" name="topic">
-                <option value="">Pick one (or just say hi)</option>
-                <option value="books">A book question</option>
-                <option value="products">An Etsy product</option>
-                <option value="collab">Collaboration idea</option>
-                <option value="reader">Reader note</option>
-                <option value="other">Something else</option>
-              </select>
-            </div>
-
-            <div class="form-group">
-              <label for="message">Your Message</label>
-              <textarea id="message" name="message" placeholder="Say what's on your mind. I don't bite." required></textarea>
-            </div>
-
-            <div class="form-group" style="display:flex; align-items:flex-start; gap:0.6rem;">
-              <input type="checkbox" id="newsletter" name="newsletter_signup" value="Yes" style="width:auto; margin-top:0.3rem;" />
-              <label for="newsletter" style="margin:0; font-weight:normal; text-transform:none; letter-spacing:normal; font-size:0.92rem;">Also send me a peek into your happy little mess, about once a month.</label>
-            </div>
-
-            <button type="submit" class="btn btn--red" style="width: 100%;">Send It</button>
-            <p class="form-note">I'll respond within a few days. Pinky promise.</p>
-
-          </form>
-        </div>
-
-      </div>
-    </div>
-  </main>
-
-  <!-- QUOTE BLOCK -->
-  <section class="quote-block quote-block--teal">
-    <div class="quote-block__inner">
-      <blockquote>"Questions, ideas, or just hello. Every message matters."</blockquote>
-      <p class="quote-block__attr">Sherrina Hansen</p>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-inner">
-        <div class="footer-brand">
-          <span class="site-nav__logo-name">Sherrina Hansen</span>
-          <span class="site-nav__logo-studio">SH Studios</span>
-          <p>Author. Artist. Dreamer. I create from the middle of a messy life. And I wouldn't have it any other way.</p>
-          <div class="footer-social">
-            <a href="https://www.instagram.com/sherrinahansen/" target="_blank" rel="noopener">Instagram</a>
-            <a href="https://www.pinterest.com/sh_studios" target="_blank" rel="noopener">Pinterest</a>
-            <a href="https://www.facebook.com/profile.php?id=100064254442328" target="_blank" rel="noopener">Facebook</a>
-            <a href="https://www.youtube.com/@sherrinahansen" target="_blank" rel="noopener">YouTube</a>
-          </div>
-        </div>
-        <div class="footer-col">
-          <h4>Explore</h4>
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="art.html">Art</a></li>
-            <li><a href="my-story.html">My Story</a></li>
-            <li><a href="books.html">Books</a></li>
-            <li><a href="free-gifts.html">Free Gifts</a></li>
-            <li><a href="https://sherrinahansen.substack.com" target="_blank" rel="noopener">Subscribe</a></li>
-            <li><a href="chat.html">Chat</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Find My Work</h4>
-          <ul>
-            <li><a href="https://www.amazon.com/author/sherrinahansen" target="_blank" rel="noopener">Amazon Books</a></li>
-            <li><a href="https://www.etsy.com/shop/3RealmsbySHStudios" target="_blank" rel="noopener">Etsy Shop</a></li>
-            <li><a href="chat.html">Send a Message</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; 2026 Sherrina Hansen &middot; SH Studios. All rights reserved.</p>
-      </div>
-    </div>
-  </footer>
-
-  <script>
-    function toggleNav() {
-      document.getElementById('nav-links').classList.toggle('is-open');
-    }
-  </script>
-
-<script src="art.js?v=4"></script>
-  <script>
-    // If the box is checked, also sign the person up on Substack.
-    // The message itself still goes to Zoho through Web3Forms either way.
-    document.getElementById('contact-form').addEventListener('submit', function () {
-      var box = document.getElementById('newsletter');
-      var email = document.getElementById('email').value;
-      if (box.checked && email) {
-        fetch('https://sherrinahansen.substack.com/api/v1/free?nojs=true', {
-          method: 'POST', mode: 'no-cors', keepalive: true,
-          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-          body: 'email=' + encodeURIComponent(email)
-        });
-      }
-    });
-  </script>
+<footer class="band"><div class="in"><div><span class="logo" >Sherrina Hansen</span><p style="margin-top:12px">I create from the middle of a messy life. And I wouldn't have it any other way.</p></div>
+<div><h3>Books</h3><ul><li><a href="coloring-books.html">Coloring Books</a></li><li><a href="fiction.html">Fiction</a></li><li><a href="journals.html">Journals</a></li><li><a href="non-fiction.html">Non-Fiction</a></li></ul></div>
+<div><h3>Find me</h3><ul><li><a href="https://www.amazon.com/author/sherrinahansen" target="_blank" rel="noopener">Amazon</a></li><li><a href="https://www.instagram.com/sherrinahansen/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.pinterest.com/sh_studios" target="_blank" rel="noopener">Pinterest</a></li><li><a href="https://www.facebook.com/profile.php?id=100064254442328" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.youtube.com/@sherrinahansen" target="_blank" rel="noopener">YouTube</a></li></ul></div>
+<div><h3>More</h3><ul><li><a href="my-story.html">My Story</a></li><li><a href="chat.html">Contact</a></li><li><a href="https://sherrinahansen.substack.com" target="_blank" rel="noopener">Subscribe</a></li></ul><p style="margin-top:16px;font-size:16px">© 2026 Sherrina Hansen, SH Studios</p></div></div></footer>
 </body>
 </html>
-
-
