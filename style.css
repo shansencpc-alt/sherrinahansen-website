@@ -82,6 +82,7 @@ footer{background:#fff;color:var(--teal)}
 footer .in{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
 footer ul{list-style:none;padding:0;margin:8px 0 0}footer li a{display:inline-block;padding:6px 0;text-decoration:none}footer li a:hover{text-decoration:underline}
 footer h3{font-size:19px}
+.five{grid-template-columns:repeat(5,minmax(0,1fr))}
 @media(max-width:860px){
  .shelf{--n:3!important}.free{grid-template-columns:1fr 1fr}.doors{grid-template-columns:1fr}.door{min-height:0}
  .book .c{height:clamp(170px,34vw,260px)}
@@ -91,6 +92,6 @@ footer h3{font-size:19px}
 @media(max-width:560px){
  .shelf{--n:2!important}.feat,.story{grid-template-columns:1fr}.feat>img,.story>img{max-width:230px}.facts{columns:1}
  .book .c{height:46vw}.tabs{gap:4px;padding-inline:8px}.tabs a{padding:11px 8px 12px;font-size:16px}
- .top nav{gap:4px 20px}.pile a:nth-child(n+5){display:none}.logo{font-size:25px}.logo img{width:46px}
+ .top nav{gap:4px 18px}.pile a:nth-child(n+5){display:none}.logo{font-size:25px}.logo img{width:46px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
